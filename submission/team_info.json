@@ -1,30 +1,24 @@
 {
-    "team_number": -1,
+    "team_number": 13,
     "team_name": "",
     "team_members": [
         {
-            "name": "",
-            "discord_username": "",
-            "eid": "",
-            "email": ""
+            "name": "Pranav Rohan Tejomurtula",
+            "discord_username": "robro531",
+            "eid": "pt8962",
+            "email": "prtej@utexas.edu"
         },
         {
-            "name": "",
-            "discord_username": "",
-            "eid": "",
-            "email": ""
+            "name": "Veera Tanish Reddy Doorsala",
+            "discord_username": "tanish_7d",
+            "eid": "vd6954",
+            "email": "veeratanish.doorsala@utexas.edu"
         },
         {
-            "name": "",
-            "discord_username": "",
-            "eid": "",
-            "email": ""
-        },
-        {
-            "name": "",
-            "discord_username": "",
-            "eid": "",
-            "email": ""
+            "name": "Vishanth Ashok",
+            "discord_username": "vishanthash",
+            "eid": "va8627",
+            "email": "vishanthashok@utexas.edu"
         }
     ]
 }
